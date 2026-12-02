@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_green">#335749</color>
+    <color name="flower_red">#C9432D</color>
+    <color name="mist_grey">#D6D0C4</color>
+    <color name="wood_brown">#4B4038</color>
+    <color name="app_background">#F4F2EC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="muted_text">#756B62</color>
+    <color name="line">#D6D0C4</color>
+    <color name="soft_green">#E9EFEA</color>
+    <color name="soft_red">#F8EAE5</color>
+</resources>
